@@ -1,0 +1,76 @@
+{
+  "boy": {
+    "size": [
+      548,
+      1402
+    ],
+    "hand1": [
+      195,
+      36
+    ],
+    "hand2": [
+      390,
+      92
+    ]
+  },
+  "girl": {
+    "size": [
+      829,
+      1320
+    ],
+    "hand1": [
+      503,
+      96
+    ],
+    "hand2": [
+      699,
+      347
+    ]
+  },
+  "apple": {
+    "size": [
+      948,
+      1071
+    ],
+    "hand1": null,
+    "hand2": null
+  },
+  "apple_bitten": {
+    "size": [
+      1058,
+      1126
+    ],
+    "hand1": null,
+    "hand2": null
+  },
+  "ball": {
+    "size": [
+      967,
+      975
+    ],
+    "hand1": null,
+    "hand2": null
+  },
+  "letter_a": {
+    "size": [
+      961,
+      1137
+    ],
+    "hand1": null,
+    "hand2": null
+  },
+  "letter_b": {
+    "size": [
+      793,
+      1035
+    ],
+    "hand1": null,
+    "hand2": null
+  },
+  "bg": {
+    "size": [
+      1672,
+      941
+    ]
+  }
+}

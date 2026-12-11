@@ -3,3 +3,5 @@
 .project
 .settings/
 target/
+# local virtualenv for the animation tooling
+.venv/
